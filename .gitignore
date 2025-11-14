@@ -1,0 +1,85 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+
+# Virtual environments
+venv/
+env/
+.imdb_env/
+*.env
+*.venv
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+*.txt
+outputs/logs/
+
+# ---------------------------
+# Project-specific
+# ---------------------------
+
+# Output artifacts
+outputs/rnn/
+outputs/lstm/
+
+# Checkpoints (if you ever save models)
+*.pt
+*.pth
+*.ckpt
+
+# Tokenizer / vocab
+vocab.json
+tokenizer.json
+
+# ---------------------------
+# OS-specific
+# ---------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon file
+Icon?
+
+# Thumbnails
+._*
+
+# ---------------------------
+# Editor / IDE
+# ---------------------------
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# ---------------------------
+# Misc
+# ---------------------------
+
+# Cache directories
+.cache/
+__temp__/
+tmp/
+temp/
